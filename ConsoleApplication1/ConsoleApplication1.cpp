@@ -7,6 +7,7 @@ int main(void)
 	printf("tretye izmenenie\n");
 	printf("this is feature-one\n");
 	printf("this is feature two");
+	printf("change by first team member");
 	return 0;
 }
 
